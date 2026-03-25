@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>quicklist</title>
+</head>
+
+<body>
+  <header>
+    <img src="./img/logo.png" alt="logo">
+  </header>
+  <section id="content">
+    <section id="list title">
+      <div class="btn">
+        <a href="#"><- Voltar</a>
+      </div>
+      <h1>Compras da semana</h1>
+    </section>
+    <form>
+      <input type="text" placeholder="Adicione um novo item" name="item" id="list-item">
+      <button type="submit">Adicionar item</button>
+    </form>
+    <ul id="list">
+      <li>
+        <div class="item">
+          <div class="checkbox-image"></div>
+          <input type="checkbox" name="" id="">
+          <p>Pão de forma</p>
+        </div>
+        <a href="" class="delete"></a>
+      </li>
+      <li>
+        <div class="item">
+          <div class="checkbox-image"></div>
+          <input type="checkbox" name="" id="">
+          <p>Café preto</p>
+        </div>
+        <a href="" class="delete"></a>
+      </li>
+      <li>
+        <div class="item">
+          <div class="checkbox-image"></div>
+          <input type="checkbox" name="" id="">
+          <p>Suco de laranja</p>
+        </div>
+        <a href="" class="delete"></a>
+      </li>
+       <li>
+        <div class="item">
+          <div class="checkbox-image"></div>
+          <input type="checkbox" name="" id="">
+          <p>Bolacha</p>
+        </div>
+        <a href="" class="delete"></a>
+      </li>
+    </ul>
+
+    <div id="alert" class="alert">
+      <img src="./img/alerta.svg" alt="icone alerta">
+      <p>O item foi removido da lista</p>
+      <button id="close">
+        <img src="./img/delete.svg" alt="icone fechar">
+      </button>
+
+    </div>
+
+  </section>
+  <script src="./script.js"></script>
+</body>
+
+</html>
