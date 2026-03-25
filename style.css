@@ -254,7 +254,7 @@ form {
 
   button{
     height: 2.75rem;
-  
+    width: auto;
     text-align: center;
   }
 }
