@@ -63,4 +63,5 @@ form.onsubmit = (event) => {
 
 function showAlert() {
   alertElement.classList.add("alert-show");
+
 }
